@@ -16,6 +16,8 @@ struct scheduler
   
        Dllist clients; /* List of all clients currently connected */
 
+## something unsure
+What should we deal with the intermediate result? Which intermediate result should be saved? How to decide this.
  
 
 
