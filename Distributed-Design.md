@@ -5,6 +5,8 @@ The purpose of the server is to hold counterexamples/hints, and to collect them 
 
 ## Server Design
 struct scheduler
+       
+
        int *currCE; /* Current best counter example found */
        int currCEsize; /* Current best counter example size */
   
